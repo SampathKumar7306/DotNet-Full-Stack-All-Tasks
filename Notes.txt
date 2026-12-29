@@ -1,0 +1,2616 @@
+Web Application : 
+-----------------
+    ->Any Application that will be run browser is called as Web Application 
+
+    Types:
+        1. Static Web Applications: 
+            ->Any Web Applications doesn't have functionalities is called as static web Applications 
+            ->To Build Static web Application required only HTML and CSS 
+
+        2. Dynamic Web Applications: 
+            ->Any Web Applications having functionalities is called as Dynamic web Applications 
+            ->To Build Dynamic web Application required HTML ,CSS and Javascript 
+           
+
+
+Web page: 
+---------
+    ->HTML document is called as web page 
+
+Web Site : 
+----------
+    ->Collection of web pages is called website
+
+Web Server : 
+------------
+    ->Collection of web sites is called web server 
+
+
+HTML: 
+-----
+    ->HTML stands for "hyper text markup language used to build structure of the web pages 
+    ->HTML contains series of Elements 
+    ->HTML introduced "tim berence lie " in the year  1991
+    ->latest version is HTML-5 
+
+
+HTML Boiler plate : 
+-------------------
+
+HTML Elements : 
+---------------
+    ->Both Opening tag , closing tag and content together is called as  Elements 
+    Ex:     <h1>  HELLO   </h1> , <body> lorem </body>
+
+    Types: 
+        1. Block level Elements
+            ->Any Elements which consumes entire width of the browser 
+            ->Ex: 
+                All heading , semantic tags,<p></p> , <div></div> , <li></li> , <tr> </tr> ..etc 
+
+
+        2. Inline level Elements
+            ->Any Elements which consumes only content width of the browser
+            Ex: all formatting tags ,<span></span> , <label></label> <a> </a> ..etc 
+
+
+
+Tags : 
+------
+     ->tags are predefine words which are inclosed with both opening and closing angular brackets
+     Types:
+        1. paired tags
+            Ex: 
+                1. heading tags 
+                2. formatting tags 
+                        i. <b></b>                  ->font bold 
+                        ii. <strong></strong>       ->font bold  :HTML-5
+                        iii. <i></i>                ->font italic
+                        iv. <em></em>               ->font italic  :HTML-5
+                        v. <sub></sub>              ->subscript 
+                        vi. <sup></sup>             ->super script 
+                        vii. <mark></mark>          ->highlight the text 
+                        viii. <center></center>     ->to align text(content ) center 
+                        x. <marque></marque>        ->to scroll the content 
+
+
+                3. other tags :  <p></p> ,<div></div> ,<span></span> , <nav></nav> , <header></header> ,<head></head> ..etc 
+        2. unpaired tags/self closing tags 
+                Ex:  <meta> , <link> , <input/> ,<col/> , <hr/> , <br/> 
+
+
+
+
+
+Attribute : 
+---------
+    ->Attribute are nothing but additional information given to the tag 
+    ->Attribute are always in opening 
+    ->most of the Attribute in key and  value pair
+
+
+
+    <marque></marque>  Attribute 
+        1. behavior : scroll , alternate , slide 
+        2. direction : left , right , up, down 
+        3. scrollamount : numbers 
+        4. bgcolor 
+        5. height 
+        6. width 
+
+
+
+List Tags: 
+-----------
+    1. ordered list 
+        -> <ol></ol> represent order list 
+        -> <ol></ol> contains <li></li> (list item) tags 
+
+        order list Attribute : 
+        ----------------------
+            1. type : a, A, 1, i, I 
+            2. start : numbers 
+            3. reversed 
+
+
+
+    2. unordered list 
+        -> <ul></ul> represent order list 
+        -> <ul></ul> contains <li></li> (list item) tags 
+
+        unordered list Attribute : 
+        ----------------------
+            1. type : none , disc, circle, square 
+          
+    3. description list/ definition list
+            ->  <dl></dl>
+            ->  <dt></dt>
+            ->  <dd></dd> 
+
+
+    4. nested list 
+
+
+
+tables : 
+---------
+    -> Table tags 
+        1. <table></table>
+        2. <tr></tr>      
+        3. <th></th>
+        4. <td></td>
+        5. <thead></thead> 
+        6. <tbody></tbody>
+        7. <tfoot></tfoot>
+        8. <colgroup></colgroup>
+        9. <col/>
+
+        table Attributes : 
+            1. border 
+            2. cellpadding 
+            3. cellspacing
+
+
+Forms in HTML : 
+---------------
+    -> Forms are used to collect user information digitally 
+    Form tags : 
+    ----------
+        1. <form></form>
+        2. <fieldset></fieldset>
+        3. <legend></legend>
+        4. <label></label>
+        5. <input/>
+        6. <select></select>            ->used to display dropdown options 
+        7. <textarea></textarea>        ->used to display flexible input box to collect text
+        8. <button></button>
+
+
+Input Type values : 
+------------------
+    1. text 
+    2. password
+    3. email 
+    4. tel 
+    5. number 
+    6. file 
+    7. color 
+    8. button 
+    9. date 
+    10. datetime-local 
+    12. week 
+    13. month 
+    14. url 
+    15. search 
+    16. submit 
+    17. reset 
+    18. radio 
+    19. range 
+    20. checkbox
+    21. image
+
+
+Input Attributes: 
+-----------------
+    1. type 
+    2. required 
+    3. value 
+    4. pattern 
+    5. placeholder
+    6. minlength
+    7. maxlength
+    8. min 
+    9. max 
+    10. accept 
+    11. src 
+    12. height 
+    13. width 
+    14. name 
+    
+
+
+Media Tags : 
+------------
+    ->Media are used display video , audio and embed youtube videos , websites , google maps in web page 
+
+    Media tags Like : 
+    ------------------
+        1.img (image): 
+            ->used to display images in page 
+            image tag Attributes: 
+            --------------------
+                1. src      ->src will take image address[path] a value (absolute path , relative path)
+
+                2. alt 
+                3. height
+                4. width 
+                5. style 
+
+
+    2. video :
+        ->video Attributes 
+            1. src  
+            2. controls 
+            3. height
+            4. width
+            5. loop
+            6. autoplay
+            7. muted 
+
+
+    3.audio :
+
+        ->audio Attributes 
+            1. src  
+            2. controls 
+            3. loop
+            4. autoplay
+            5. muted 
+
+
+    4.iframe :
+
+
+
+
+https://github.com/ashokm0603/.Net-Full-Stack-Classes.git
+        
+
+
+
+03-12-2026:
+=============
+
+Semantic tags : 
+---------------
+    -> Semantic tags are used to build structure of the web page
+    -> This tags are introduced in HTML 5 version 
+    -> Using Semantic web we can increase SEO(search engin optimization) to web site  
+    ->Semantic Tags are Like : 
+        1. <header></header>
+        2. <footer></footer>
+        3. <nav></nav>
+        4. <main></main>
+        5. <section></section>
+        6. <aside></aside>
+        7. <article></article>
+        9. <details></details>
+        10. <figure></figure>
+        11. <strong></strong>
+        12. <em></em> ..etc
+CSS: 
+-----
+
+
+Color Values : 
+--------------
+        1. color name 
+        2. rgb(red, green, blue) 
+        3. rgba(red, green , blue , alpha)
+        4. hsl(hue, saturation, lightness)
+        5. hsla(hue, saturation, lightness, alpha)
+        6. hexa-code 
+        
+
+
+text Properties : 
+------------------
+    1. text colorings Properties
+        1. color : 
+        2. text-shadow : x y alpha colorValue;
+
+        3. background-image: url() , linear-gradient() , radial-gradient(), conic-gradient()
+        4. color:transparent 
+        5. webkit-background-clip: text
+
+ 
+    2. text alignments Properties
+        1. text-align: center , left , right , end, start , justify
+        2. letter-spacing: px 
+        3. work-spacing: px 
+        4. line-height: number/ px 
+        5. text-indent: px 
+        6. direction: rtl , ltr 
+        7. unicode-bidi: bidi-override;
+
+
+    3. text transform Properties
+        1. text-transform : uppercase , lowercase , capitalize 
+
+    4. text decoration Properties 
+        1. text-decoration-line: underline , overline , line-through
+        2. text-decoration-style: none , solid , double , dotted , dashed, wavy
+        3. text-decoration-thickness: px 
+        4. text-decoration-color : 
+
+        short-hand-form 
+            text-decoration: 
+
+04-12-2026:
+===========
+
+    5. text overflow Properties 
+        1. overflow : visible , scroll , auto , hidden 
+        2. overflow-x :visible , scroll , auto , hidden 
+        3. overflow-y :visible , scroll , auto , hidden 
+        
+    6. font Properties
+        1. font-style : normal , italic , oblique 
+        2. font-weight :lighter, bolder , bold , 100 ,200 ,300 -- 900
+        3. font-size: 
+        4. font-family:   
+
+
+CSS Box Model: 
+--------------
+    -> CSS Box Model contains 
+        1. content 
+        2. padding
+            ->the space between content and border 
+            ->padding Properties : 
+                1. padding-left 
+                2. padding-right 
+                3. padding-bottom
+                4. padding-top
+
+                short-hand-form
+                 5. padding:  
+        3. border 
+            ->the space between padding and margin 
+            ->border Properties : 
+                1. border-style 
+                2. border-color 
+                3. border-width 
+
+                short-hand-form:
+                 4. border: width style color ; 
+
+                 5. border-right: width style color  
+                 6. border-left: width style color  
+                 7. border-bottom :width style color 
+                 8. border-top :width style color 
+
+            border-radius Properties: 
+            --------------------------
+                1. border-top-left-radius
+                2. border-top-right-radius
+                3. border-bottom-left-radius
+                4. border-bottom-right-radius
+
+                short-hand-form:
+                border-radius: 
+
+            box-shadow: x y alpha color ;
+
+        4. margin 
+            ->the space between border and outline of the browser  
+            ->margin Properties : 
+                1. margin-left 
+                2. margin-right 
+                3. margin-bottom
+                4. margin-top
+
+                short-hand-form
+                 5. margin:  
+
+
+background Properties: 
+-----------------------
+    1. background-color 
+    2. background-image 
+    3. background-position : center , right , left , top right , top center , top right  ,bottom right , bottom center , bottom right   
+    4. background-repeat : repeat , no-repeat , repeat-x , repeat-y 
+    
+    5. background-attachment : scroll , fixed 
+    6. background-size :cover , contains , px 
+
+
+
+display Properties : 
+---------------------
+    ->  display:  none , block , flex, grid , inline , inline-flex 
+
+
+    1. flex Properties 
+            1. display: flex 
+            2. flex-warp : no-warp , warp , warp-reverse 
+            3. flex-direction : column , column-reverse , row , row-reverse
+            4. justify-content : center , start , left , right , end , space-evenly , space-between , space-around 
+            5. align-items :  center , baseline , end 
+
+            child elements flex Properties: 
+                1. flex-grow 
+                2. flex-shrink 
+                3. flex 
+                
+    2. grid Properties
+        1. display:grid 
+        2. grid-template-columns: 
+        3. grid-template-rows: 
+        4. row-gap 
+        5. column-gap 
+
+        child elements grid Properties: 
+            1. grid-column-start 
+            2. grid-column-end 
+            3. grid-row-start 
+            4. grid-row-end 
+
+
+
+transform Properties: 
+---------------------
+    1. transform : 
+            i.  translate(px,px) 
+            ii.  translateX(px) 
+            iii.  translateY(px) 
+            iv.  scale(number,number) 
+            v.  scaleX(number) 
+            vi.  scaleY(number) 
+            vii.  skew(deg,deg) 
+            viii.  skewX(deg) 
+            X.  skewY(deg) 
+            xi.  rotate(deg,deg) 
+            Xii.  rotateX(deg) 
+            Xiii.  rotateY(deg) 
+
+
+Animations : 
+------------
+    ->Animations are used to apply stylings effect with stages 
+    ->Animations are introduced in CSS 3 version 
+    ->Animations will work only when it contains animation-duration 
+    ->We can declare animation using "@keyframes "
+
+    Animation Properties: 
+        1. animation-name:
+        2. animation-duration: s , ms 
+        3. animation-iteration-count: number , infinite 
+        4. animation-timing-function: ease , ease-in , ease-out , linear , ease-in-out
+        5. animation-delay; s, ms 
+
+        short-hand-form : 
+            animation: 
+
+
+Position Properties: 
+---------------------
+    1. position : static , relative , absolute , fixed , sticky
+    2. top 
+    3. bottom 
+    4. right
+    5. left
+
+
+Responsive Web Design (using media queries):
+-----------------------------------------
+"@media screen "
+
+
+
+
+https://meet.google.com/hof-skqv-udo
+
+05-12-2026
+===========
+
+Javascript : 
+------------
+    -> Javascript is the Scripting language as well as programming language
+
+    ->Javascript is the dynamically typed 
+    ->Javascript having only single callStack 
+    
+Uses : 
+------
+    ->Using Javascript We can build dynamic web Applications 
+    ->We can achieve DOM(document object model) functionalities
+    ->We can manipulate HTML and CSS 
+    ->Using JS we can fetch data from server(API's) / we can send data to server
+
+history : 
+----------
+    -> Javascript is developed by "brenden eich" in the year 1995 
+    ->mocha ->live script -> javascript ->netscape(browser company)->ECMA (1996)->new features ->release new version in 1996 (ES1) [ECMA Script] 
+
+
+implementations : 
+-----------------
+    1. inline javascript
+    2. internal javascript
+    3. external javascript
+
+Tokens : 
+--------
+    ->Tokens are the smallest units in Javascript 
+    Types : 
+        1. Identifiers
+            ->Identifiers names given to the code 
+            ->In the place Identifiers we can't use keywords
+            Ex: 
+            variable names ,class names , function names
+
+        2. keywords 
+            ->keywords are predefine words which having its own meaning 
+            ->In Js total 66 keywords are present 
+            Ex: extends , var , let , const , function , if , for , while , else , 
+            assert , abstract , boolean , break , byte , class , case , continue , do , double , delete , enum , final , finally , float , goto , import , impotent, instanceof , in , of, void , int , super , this , try , throws , throw , volatile , public, protected , package ..etc 
+
+        3. literals
+            ->literals are the values given in Js code 
+            Types: 
+                1. String literals
+                2. numeric literals
+                3. boolean literals
+        4. operators 
+            ->operators are the symbols used to perform some operations on operands 
+            Ex1: 10+20
+            Ex2: 10++
+            Ex3: true?"true Condition":"false condition
+            Types : 
+                1.Athematic operators(+,-,/,*, %, **)
+                2.login operators (&& ,||, !)
+                3.assignment operators(=,+=,-=,/=,*=,%=)
+                4.bitwise operators (&,|,^) 
+                5.relational operators(<,>,<=,>=,==,===,!=)
+                6.shift operators(<<,>>)
+                7. unary operators(++,--)
+                8. ternary operators(condition?expr1:expr2)
+
+
+        5. separators
+            ->separators are used to separate the given code 
+            Ex: [] ,{},<> ,"", '' , , ,. ,:, ; ,()..etc 
+
+        6. comments 
+            ->comments used to add description to code or committing code 
+            Types: 
+                1. Single line comments -> //
+                2. Multi Line comments  -> /*  
+                                            ------
+                                            ------ */
+
+Variables: 
+----------
+    ->Variables are named memory location used to store data/values and can change N no. of times during  execution
+
+    operations on Variables : 
+    -----------------------
+    1. variable declaration
+        ->defining or naming a variable is called variable declaration
+        Syntax: 
+            variable_keyword variable_name;
+
+        Ex: 
+            let role;
+
+    2. variable initialization
+        ->assigning/storing a values to the variable
+        Syntax: 
+            variable_name=literals(values)
+        Ex: 
+            role="senior developer"
+
+        Ex2: let phonNo="9874561230"
+
+        
+
+    3. variable utilization  
+        ->using/accessing/print a variable is called as utilization
+        Ex: 
+            console.log(role);
+            console.log(phoneNo);
+
+
+    4. variable Re-declaration
+
+    5. variable Re-Initialization 
+
+way to declare variables in Js : 
+---------------------------------
+    1. let 
+        ->let variables acts like a block scop we can access let variables within the block
+        ->declaration and initialization of let in same or different line possible 
+        ->let variable re-initialization is possible but re-declaration not possible
+        ->we can  not hoist let variable
+
+
+
+hoisting in JS :
+---------------
+    ->utilization variables/functions before  declaration 
+
+
+    2. var 
+        ->var variables acts like a global scop we can access var variables within script
+        ->var variable present in windows object 
+        ->declaration and initialization of var in same or different line possible 
+        ->var variable re-initialization and re-declaration possible
+        ->we can  hoist var variable
+        
+
+    3. const 
+        ->const variables acts like a block scop we can access const variables within block
+        ->const variables are final can not update values
+        ->declaration and initialization of const in same position but different line is not possible 
+        ->const variable re-initialization and re-declaration not possible
+        ->we can not hoist const variable
+
+DataTypes: 
+----------
+    ->DataTypes represent the what of data we are storing on variables 
+
+    Types: 
+        1. Primitive DataTypes
+            1.number 
+            2.string 
+            3.boolean
+            4.undefine 
+            5.null 
+            6.bigint
+            7.symbol 
+
+        2. Non-Primitive DataTypes
+            1.Arrays 
+                ->
+                    1. literal way 
+                    2. using Array Constructor
+
+                Array Inbuilt Functions : 
+                ------------------------
+                    Ex: present in JAVASCRIPT/Arrays.html file 
+
+07-12-2026:
+============
+    1. map() 
+    2. filter() 
+        ->filter is the higher order built function present in Array class used to filter the array elements
+
+    3. reduce()
+        ->reduce is the higher order built function present in Array class used to return single output
+
+
+
+originalPrices=[450,20,45,30,65]
+1. add 150rs for each prices in originalPrices  
+    output: [600,170,195,180,215]
+2. filter the mapped prices where the prices are greater than 50rs and less than 450rs
+    output: [170,195,180,215]
+3. do total sum of filtered prices 
+    output : 760
+
+
+
+2.function:
+------------ 
+    ->function are block of statement that will get execute when ever it is called 
+    note: 
+     1.using functions we can achieve code reusability
+     2.also web increase the code readability
+
+javascript function types: 
+--------------------------
+    1. Anonymous function 
+    2. normal function/named function
+    3. functional expression
+    4. first class function
+    5. immediate invoking function[IIF]/ self calling function
+    6. Arrow function [ES-6]
+        ->arrow function is the ES6 features introduced to reduce the syntax of the function
+        ->we can not hoist the arrow function
+
+    7. Nested function
+        ->function  having one or more is called as Nested function
+
+    8. Higher order function
+        ->Any Functions that will accept another functions as a parameters 
+
+    9. callback function
+        ->Any functions which will pass a value to higher order function
+
+
+    10. generator function 
+
+
+3.object
+----------
+    object real entities used to store data in form of key and value format 
+
+    Syntax: 
+        {
+            key1:value1, 
+            key2:value2,
+            key3:value3, ...
+        }
+
+    Object Inbuilt functions: 
+    ----------------------
+        1. Object.keys()
+        2. Object.values()
+        3. Object.entries()
+        4. Object.seal()
+        5. Object.isSealed()
+        6. Object.freeze() 
+        7. Object.isFrozen()
+
+
+JSON(javascript object notation): 
+---------------------------------
+    -> Json is similar Javascript Object 
+    -> Used with file extensions ,In API's 
+    -> also used to store data in mongodb in document formate(document having JSON/BSON data)
+
+    Inbuilt Functions : 
+    -----------------
+        1. JSON.stringify()
+        2. JSON.parse() ->string object to JSON data 
+
+
+
+BOM(Browser Object Model): 
+--------------------------
+    ->Each and every browsers contains predefine inbuilt BOM 
+    ->BOM contains inbuilt windows Object
+
+Windows Object: 
+---------------
+    ->Windows object is predefine global inbuilt object 
+    ->It contains lot of functions and objects 
+
+
+DOM (document Object Model)
+===========================
+    ->Dom is predefine inbuilt object present in windows 
+    ->using DOM we can Manipulate HTML and CSS 
+    ->build Dynamic pages using DOM 
+
+    Types: 
+        1. DOM Methods 
+        2. DOM Selectors 
+        3. DOM Events 
+            click events , key events , mouse Events , form events , play events ...etc 
+
+            3 ways : 
+                1. attribute way 
+                2. property way 
+                3. using addEventListener
+
+08-12-2026:
+============
+
+Browser Storages : 
+-------------------
+    1. localStorage (Permanent Storage) 
+        i.localStorage.setItem(key , value) 
+        ii.localStorage.getItem(key)
+        iii.localStorage.removeItem(key)
+        iv. localStorage.clear()
+    2. sessionStorage (temporary Storage) 
+        i.sessionStorage.setItem(key , value) 
+        ii.sessionStorage.getItem(key)
+        iii.sessionStorage.removeItem(key)
+        iv. sessionStorage.clear() 
+
+
+
+Promise : 
+---------
+    -> then() and catch()
+
+    ->Promise consists 3 states/stages 
+        1. pending state
+        2. fullfil/resolve state 
+        3. reject state 
+
+
+fetch API data using fetch()
+----------------------------
+
+
+
+
+
+Error handling:
+----------------
+    -> 
+
+    1. try
+    2. catch() 
+    3. finally
+
+
+
+import and export modules in JS : 
+---------------------------------
+    1. require("folderName/fileName") -> commonJS 
+    2. import {functionName/variableName} from "folderName/fileName" ->moduleJS
+    3. module.exports ={} ->commonJS
+    4. export default functionName/variableName ->moduleJS
+
+
+
+
+
+
+TypeScript : 
+------------
+
+
+
+DataTypes : 
+----------
+    1. number 
+    2. string 
+    3. object 
+    4. boolean
+    5. Arrays 
+    6. interface Type 
+    7. Class Type 
+    8. null 
+    9. unknown 
+    10. undefine 
+
+    11. unions (|)
+    12. intersections(&)
+
+
+       variable:Array<T>
+
+
+OOPS : 
+-----
+
+class : 
+-------
+    ->class is blue print or template used to create object 
+    ->class contains 3 members
+        1. data members/variables
+        2. functional members/methods 
+        3. Constructor
+
+1. data members/variables: 
+    ->data members are named memory location used to store data 
+
+    Syntax: variable:dataType=values;
+
+2. functional members/methods 
+    ->block of statements which get execute when ever it is called 
+        1. static methods 
+        2. non-static methods 
+
+3. Constructor: 
+    ->Constructor is spacial member of the used to initialize variable
+    ->Constructor will get execute automatically when we create object 
+    ->Constructor is always non-static 
+    ->In JS/TS we will declare Constructor using "constructor()" keyword
+
+
+09/12/2026 : 
+============
+
+Inheritance/IS-A relationship
+-----------------------------
+    ->acquiring/ inherit Properties from one class to another class is called as a Inheritance 
+    ->using "extends" keyword we can single class Properties to subclass
+            1. class -> class       : extends
+            2. interface->class     : implements 
+            3. interface->interface : extends 
+            4. class-> interface is  not possible  
+
+    Types  : 
+        1. single Inheritance 
+            ->single subclass inheriting/acquiring Properties from only one super class 
+            ->Class Diagram
+
+
+
+        2. multiLevel Inheritance
+        3. multiple Inheritance
+        4. Hybrid Inheritance
+        5. Hierarchical Inheritance
+
+Reference Variable: 
+
+
+1. class 
+2. interface 
+3. enum 
+4. decorator 
+
+
+
+method Overloading : 
+--------------------
+    ->developing a multiple methods with the same but variation in the arguments list 
+    ->variation in the arguments means 
+        1. variation in the length of the arguments
+        2. variation in the order of accordance 
+        3. variation in dataTypes 
+
+
+method OverRiding: 
+---------------------
+    ->developing a method in subclass with the same name and signature as in superClass but different implementations in subclass 
+    ->without Inheritance/IS-A relationship we can perform method OverRiding
+    ->In case of Method OverRiding we will overRidden implementations
+
+Note: 
+    ->When ever we want to add new features to existing System 
+
+Method Hiding: 
+--------------
+    ->In case of method OverRiding subclass implementations Hiding SuperClass Properties 
+
+
+polymorphism: 
+--------------
+    -> An Object showing different behaviors throughout it's life cycle 
+    ->poly means many , morphisom means forms 
+
+
+    Run Time polymorphism : 
+    ------------    --------
+        ->method declaration will get bended to its definition during run time based on Object creation
+        ->Run Time polymorphism is also called as dynamic bending
+        Ex: Method OverRiding
+
+
+        
+10-12-2026
+============
+    Compile Time polymorphism: 
+    -------------------------
+        ->method declaration will get bended to its definition during Compile time based on arguments passing while calling time 
+        ->CompileTime polymorphism is also called as static bending
+
+
+abstract method: 
+----------------
+    ->Any method having only method declaration without method body is called abstract method 
+    ->In class contains abstract methods without implementations we need to declare that method as with "abstract" keyword 
+    ->abstract methods are always non-static
+
+
+abstract Class: 
+--------------
+    ->Any Class contains abstract methods that class need to declare with "abstract" keyword 
+                or 
+    ->Any class contains abstract methods that class is called as a abstract class
+    ->we can not create Object for abstract class 
+
+    abstract class contains: 
+        1. abstract methods 
+        2. normal method (concrete methods)
+        3. data members/variables 
+        4. constructor
+
+Access Specifiers : 
+------------------
+    1. public -> we can access public members within the class , outside the class and outside the module 
+    2. private ->we can access private members only within the class 
+    3. protected ->we can access protected members within the class , outside the class and outside the module with IS-a relationship
+
+Encapsulation : 
+----------------
+
+
+
+
+Generics: 
+---------
+    ->Generics allow us to create reusable components , functions , class that work with different data types while maintaining type safe 
+
+    without Generics: 
+    --------------------
+        function addition(a:number):number{
+            return numberValue;
+        }
+        addition(10)
+
+    with Generics: 
+    --------------------
+        function addition<T>(a:T):number{
+            log(a);
+            return NumberValue;
+        }
+        addition<string>("HELLO")
+        addition<number>(50)
+
+
+Namespace In TypeScript:
+------------------------
+    ->used to organize related variables , functions , classes , interfaces into a single logical group
+    ->It helps to avoid naming conflicts and marks code more organized and reusable
+
+    ->using "namespace" keyword we can declare 
+    Ex: College management application 
+            1. students 
+            2. teachers 
+            3. subjects ..etc 
+
+11-12-2026 
+=============
+
+Modules in TypeScript:
+-----------------------
+    -> module in TypeScript is a file that contains related variables, Functions, classes or interfaces
+    ->we can share data file to another file 
+        1. import ->using import we can import data from another file 
+        2. export ->used to export data to another file 
+
+    steps: 
+    -----
+        1. create folder open in Cmd and enter "npm init -y"
+        2. install TypeScript using command "npm install typescript --save-dev"
+        3. initialize typescript using "npx tsc --init" 
+        4. Compile "npx tsc"
+
+
+tsconfig.json :
+--------------
+
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "target": "es2020",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "verbatimModuleSyntax": false,
+
+
+
+
+Decorators : 
+------------
+    ->Decorators are the special function is used to add extra functionalities or modify behavior of the class or methods or Properties without changing its origin code 
+    ->Decorators called automatically if the file.js execute ,its not depending on object creation 
+    ->Decorators are indented with symbol "  @ "
+
+    ->Real-time Applications : 
+        1. logging user activities 
+        2. checking user authentication
+        3. validating data 
+        4. defining routes/ components in angular
+
+    Types: 
+        1. class Decorators: 
+            -> A class Decorators is used to modify or provide additional information about the class
+
+        Syntax: 
+            function functionName(){
+
+            }
+
+            @functionName
+            class ClassName{
+
+            }
+
+        2. Method Decorators: 
+            ->A method Decorator add functionality to a class method 
+        Syntax: 
+            function functionName(){
+
+            }
+
+            
+            class ClassName{
+
+                @functionName
+                methodName(){
+
+                }
+
+            }
+    3. property Decorator: 
+        ->property decorator is used to observe or add metadata to a class property
+        Syntax: 
+
+            function functionName(){
+
+            }
+
+            class ClassName{
+                @functionName
+                variableName:<dataType>
+
+                methodName(){
+
+                }
+            }
+
+14-12-2026
+===========
+
+    4. Decorator Factory:
+        ->decorator Factory is a function that return a decorator.
+        ->it allow us to pass parameters to decorator
+        Syntax: 
+
+            function functionName(parameters...){
+
+            }
+
+            @functionName(values..)
+            class ClassName{
+                
+            }
+
+
+
+JS math functions:
+-------------------
+    1. Math.sqrt()
+    2. Math.random()
+    3. Math.cbrt()
+    4. Math.floor()
+    5. Math.ceil()
+    6. Math.round()
+    7. Math.pow()
+    8. Math.min()
+    9. Math.max()
+
+JS Date Functions: 
+------------------
+    ->Date is predefine inbuilt Object class 
+
+
+JS Time Functions : 
+--------------------
+    1. setInterval()
+        ->setInterval is the higher order function that will execute infinite time for every set of interval time 
+         
+        Syntax: 
+            setInterval(function,delay)       
+
+    2. setTimeout()
+        ->setInterval is the higher order function that it will execute once after some delay of time 
+        Syntax: 
+            setTimeout(function,delay)       
+        
+
+String Inbuilt Functions :
+---------------------------
+    1. toString()
+    2. chartAt()
+    3. slice()
+    4. subString()
+    5. concat()
+    6. replace()
+    7. replaceAll()
+    8. split()
+    9. indexOf()
+    10. lastIndexOf() 
+
+
+
+
+
+Angular JS : 
+--------------
+
+
+
+steps to install and setup angular app: 
+----------------------------------------
+    1. download and install node version 21 above 
+    2. install angular in CLI by entering command 
+                "npm install -g @angular/cli"
+
+    3. To verify angular enter command  
+                "ng version" 
+    4. create angular new project using 
+                "ng new projectName"
+
+
+
+Components:
+-----------
+        ->Components are the smallest UI Blocks 
+        ->Components are reusable in Nature 
+        ->In Angular we will declare class Component using "@component" decorator
+        ->@component decorator is the parametrized 
+                @component({
+                    imports:[],
+                    exports:[],
+                    selector:"",
+                    styleUrl:"",
+                    templateUrl:"" ,
+                    style:{},
+                    template:""
+                    standalone:boolean 
+                })
+
+        ->In Angular using CLI we can generator Component 
+                "ng generate component ComponentName" 
+                            or 
+                "ng g c ComponentName"
+
+        ->Components consists 
+                    .ts 
+                    .html 
+                    .css 
+                    .spec.ts 
+
+
+15-12-2026
+============
+
+Component Linking and Reuse  : 
+-------------------------------
+        ->generate required components and import another component .ts file 
+        ->and link all imported classes in "imports" in @component decorator 
+        ->take selector value in generated component .ts and use that in required component .html 
+
+
+login Component : 
+-----------------
+    login.ts :
+
+        @component({
+            imports:[],
+            selector:"app-login",
+            styleUrl:"./login.css",
+            templateUrl:"./login.html"
+        })
+        export class Login{
+
+        }
+
+    login.html:
+        <h1>Welcome to Login </h1>
+
+    login.css:
+        h1{
+            color:red,
+            text-align:center,
+            font-style:italic 
+        }
+
+app Component : 
+---------------
+    app.ts: 
+    
+    import {Login} from "./login/login"
+      @component({
+            imports:[Login],
+            selector:"app-component",
+            styleUrl:"./app.css",
+            templateUrl:"./app.html"
+        })
+        export class App{}
+
+
+    app.html: 
+        <h1>This is App Component </h1>
+        <app-login></app-login>
+
+Routers In Angular: 
+-------------------
+    ->Routers is a mechanism is Angular used to navigate from one component to another component without reloading a page 
+    ->In will Support Inbuilt routers 
+    ->Angular provides the "@angular/router" package to implement routing in single page application (SPA)
+
+
+url: 
+
+    https://www.google.com/user/421
+                    or
+    https://www.google.com/users?city='bengalore'&&age=25
+
+
+important Routing Concepts: 
+----------------------------
+    1. Routes            ->collection of route configuration 
+    2. Router            ->Service used for programmatic navigation
+    3. RouterLink        -> navigate b/w routes using HTML 
+    4. RouterOutlet      ->display the matched component
+    5. ActivatedRoute     ->Access route parameters and query parameters
+    6. RouterLinkActive  -> Applies Css classes to active links 
+    7. provideRouter()   ->configures routing in standalone application
+    8. RouterModule      ->configures routing in NgModule-based applications 
+
+Types of Routes in Angular: 
+---------------------------
+    1. basic/static routing
+        ->Navigating to a component based on router path 
+
+    2. parameterized/dynamic routing
+        ->used to pass dynamic values through the URL path 
+        Ex: 
+            get product Details based on ProductID 
+
+        route declaration Syntax: 
+        -------------------------
+            {path:"path/:id", component=ComponentClassName}
+
+
+        Ex:    
+            {path:"product/:id", component=Product}
+
+            <a [routerLink]=["path", id]></a>
+        
+        url: 
+            http://localhost:4200/product/1 
+
+
+        ->To get params in required component 
+                route=inject(ActivatedRoute)
+                paramsID=route.snapshot.paramMap.get('id')
+        
+
+    3. query parameter routing
+        ->query parameter routings are using filtering data based on query values in URL 
+
+        Ex: 
+            get product Details based on min and max prices  
+
+        route declaration Syntax: 
+        -------------------------
+            {path:"path/:id", [queryParams]={}    component=ComponentClassName}
+
+
+        Ex:    
+            {path:"product", component=Product}
+
+            <a routerLink="/product" [queryParams]={ 
+                minPrice=1000,
+                maxPrice=20000,
+                category="electronic devices"
+            }  ></a>
+
+
+16-12-2026
+===========        
+    4. redirected routing 
+        ->automatically redirects the user from one route to another route 
+
+        Ex: app.route.ts
+        export const routes: Routes = [
+            { path: "", redirectTo: "login", pathMatch: 'full' },
+            { path: "login", component: Login }
+            ]
+        Note: pathMatch: 'full' ensures that the redirect occurs only when the entire path matches th empty path 
+
+
+    5. wild card routing
+        ->used to handle invalid or undefined URL's path 
+        Ex: app.route.ts
+
+            {path:"**", component:NotFound }
+
+
+    6. protected routing
+        ->protected routes are used to restrict access to specific pages based on authentication , authorization or condition 
+
+        ->In Angular protected routes are implemented using Route Guards 
+
+        ->In Angular to generate guard using CLI 
+                ng g guard guardName 
+            Ex: 
+                ng g guard guards/user-auth
+
+                ng g c components/not-found 
+                ng g c components/unauthorized
+
+        Types of Route Guards : 
+        -----------------------
+            1. CanActivate          ->controls access to a route 
+            2. CanActivateChild     ->Controls access to child routes 
+            3. CanDeactivate        ->Controls whether a user can leave a route 
+            4. CanMatch             ->Controls whether a route can be matched
+            5. CanLoad              ->Controls Lazy loading of modules 
+
+
+    7. nested routing
+        ->Used to display child Components inside a parent component 
+        ->Ex: 
+
+            Profile -> settings , privacy and Security , theme 
+            http://localhost:4200/profile/settings 
+            http://localhost:4200/profile/privacy
+            http://localhost:4200/profile/theme
+
+        Ex: 
+            Product->edit , delete , update 
+            http://localhost:4200/product/edit 
+            http://localhost:4200/product/delete
+            http://localhost:4200/product/update 
+
+
+        Syntax: 
+            app.route.ts 
+                {
+                    path:"profile",
+                    children:[
+                            {path:"settings", component:Settings}
+                            {path:"privacy", component:Privacy}
+                            {path:"themes", component:Themes}
+                    ]
+                    component:Profile
+                }
+
+Directives : 
+------------
+    ->Directives is a spacial class in Angular that is used to change the Appearance , behavior or Structure of the HTML DOM Elements 
+
+    ->Angular uses the "@Directive()" decorator to define custom directives 
+
+    ->Directives are allows developers to extend HTML functionality by adding , removing HTML Elements or adding,removing stylings 
+
+    Types Directives:
+    -----------------
+        1. Component Directives : 
+                ->Component is a spacial type of Directive that contains its own template (.html) , stylings (.css) and Business login (.ts)
+
+            Ex 1 : 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    template:"<h1>  THIS IS HOME PAGE </h1>",
+                    stylings:"{h1:{color:'red',backgroundColor:'green'}}"
+                })
+                export class Home{
+
+                }
+
+            Ex 2 :
+                home.html 
+                        <div>HELLO {{name}}</div>
+
+                home.css 
+                        div{color:red}
+
+                home.ts 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    templateUrl:"./home.html",
+                    stylesUrl:"./home.css"
+                })
+                export class Home{
+                        name="Rajesh"
+                }
+
+    2. Structural Directives : 
+        ->Structural directives are used to add , remove or repeat elements in the DOM dynamically
+
+       1. traditional structure directives 
+            ->generally traditional Structural directives are indicated "*"
+            i. *ngIf 
+            ii. *ngFor 
+            iii. [ngSwitch]  -> *ngSwitchCase , *ngSwitchDefault
+
+            Note: important for traditional Structural directives is required to import "CommonModule" from "@angular/common" package
+
+        2. Modern Structural directives 
+            ->This modern Structural directives are introduced in Angular 17+ 
+            i. @if()
+            ii. @else
+            iii. @for() 
+            iv. @switch()
+            v. @case()
+            vi. @default 
+
+    
+3. Attribute Directives : 
+--------------------------
+    1. [ngStyle]
+            syntax: 
+                    [ngStyle]="{'property':'value'}"
+            Ex: 
+                    [ngStyle]="{'color':'red', 'display':'flex'}"
+
+    2. [ngClass]
+            syntax: 
+                    [ngClass]="{className:boolean}"
+            Ex:     
+                    fileName.css
+                        .passStylings{
+                            color:green;
+                            background-color:#009900
+                        } 
+
+                    [ngClass]="{passStylings:true}"
+                    [ngClass]="{passStylings:marks>50}"
+
+different b/w ngClass and ngStyle: 
+---------------------------------
+    ngStyle                         ngClass
+
+->uses CSS properties and          -> use CSS Class names
+    values
+->suitable for dynamic CSS values  ->suitable for reusable stylings 
+->[ngStyle]="stylings"             -> [ngClass]="classes"
+->Attribute directives             ->Attribute directives  
+
+Custom directives : 
+-------------------
+    1. @Directive()         ->defines a custom directive
+    2. selector             ->Identifies where the directive is applied
+    3. ElementRef           ->provides access to the host DOM element 
+    4. Render2              ->provides methods to manipulate DOM element 
+    5. @HostLister()        ->Listens to host element events 
+    6. @HostBinding()       ->Binds values to host element properties
+
+
+    ->In Angular to generate directive use CLI command 
+                "ng g d directiveName"
+
+
+Pipes: 
+------
+    ->Pipes are used to convert data from one format to another format without changing original  Data 
+
+    Types Pipes: 
+    -----------
+        1. CurrencyPipe 
+        2. UppercasePipe 
+        3. LowercasePipe 
+        4. SlicePipe 
+        5. DatePipe 
+        6. JSONPipe 
+        7. PercentagePipe    ->50000|percentage:10
+        8. NumberPipe 
+        9. TitleCasePipe
+
+    ->In Angular pipe are indicated with "|" 
+
+
+Custom Pipes : 
+--------------
+     ->Any pipes are define by user to convert data from one format to another format before display in HTML Page with changing original Data  
+
+    Concepts : 
+        1.@Pipe()           ->Decorator used to define a pipe 
+        2.name              ->Name used in the HTML template 
+        3.PipeTransform     ->interface that defines the transform method 
+        4.transform()       ->Contains the data transformation logic
+        5.value             ->input receives from the template
+        6.standalone        ->allows the pipe to be imported directly 
+
+    ->In Angular to Generate PIPE using CLI command 
+            'ng g p pipe-name'
+                or
+            'ng g pipe pipe-name'
+
+
+HTTPClient Module: 
+-------------------
+    ->HTTPClient is an Angular Service used to communicate with backend API's using HTTP request
+    
+    -> it is Available in the "@angular/common/http" package
+
+    HTTP Methods : 
+    --------------
+
+subscribe()? : 
+-----------
+The HttpClient.get() method returns an Observable. The subscribe() method initiates the HTTP request and receives the response.
+
+Angular : 
+
+    this.http.get<any>(url).subscribe({ 
+                            next: (response) => { console.log(response); }, 
+                            error: (error) => { console.log(error); }, 
+                            complete: () => { console.log("Request completed"); 
+                            }
+                            });
+    
+    
+
+Dependence Injection: 
+---------------------
+    ->Dependence Injection (DI) is a design pattern in which an object receives its required dependencies from an external source instead of creating instance(Object of that Class)
+                        or
+    ->Dependence Injection is a design pattern used to utilize another class properties without creating instance of that class 
+
+    ->in Angular , the "Injector" is responsible for creating , managing and supplying  dependencies to component , service, directive , pipes 
+
+
+    withOut Dependence Injection: 
+    ------------------------------
+
+    userData.ts: 
+    
+       export class UserData{
+           private data=[
+                {name:"ravi", email:"ravi@gmail.com},
+                {name:"sai", email:"sai@gmail.com},
+                {name:"abc", email:"abc@gmail.com},
+            ]
+            getUserData(){
+                return this.data;
+            }
+        }
+
+
+    user.ts 
+
+       import {UserData} from "./userdata"
+       export class Users{
+            displayUser(){
+                allUsers=new UserData().getUsers();
+                consol.log(allUsers)
+            }
+       }
+
+with Dependence Injection: 
+------------------------------
+
+    userData.ts: 
+    
+       export class UserData{
+           private data=[
+                {name:"ravi", email:"ravi@gmail.com},
+                {name:"sai", email:"sai@gmail.com},
+                {name:"abc", email:"abc@gmail.com},
+            ]
+            getUserData(){
+                return this.data;
+            }
+        }
+
+
+    user.ts 
+
+       import {UserData} from "./userdata"
+       export class Users{
+            constructor(private allUsers:UserData){}
+            displayUser(){
+                consol.log(this.allUsers.getUserData())
+            }
+       }
+
+
+Why we need DI : 
+---------------
+    -> Reduces tight Coupling between Classes 
+    -> improves code reusable
+    -> allows sharing service instances across components 
+    -> simplifies unit uniting and mocking 
+    -> improves code maintainability 
+    -> Manages dependency creation and lifeCycle
+
+
+
+tight Coupling: 
+-------------
+    ->It means one class is highly dependent on another class implementations
+    ->Changes in one class may require changes in another class 
+
+    Ex: Without Dependence Injection
+        class EmailService{
+            sendMsg(){
+                console.log("email send successfully")
+            }
+        }
+        class Notification{
+            service=new EmailService();
+            notify(){
+                this.service.sendMsg()
+            }
+        }
+
+
+
+    class Message{
+        sendMsg(){
+        }
+    }
+
+    class TextMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+    class LocationMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+
+    class User{
+       constructor(private m:LocationMsg){}
+
+       m.sendMsg()
+    }
+
+
+
+@Injection()
+----------
+    ->It is an Angular decorator that enables a class to participate in Angular's dependency injection System
+
+
+Way to inject dependencies in Angular : 
+-------------------------------------
+    1. constructor 
+    2. using inject()    ->Modern angular approach , doesn't required constructor  
+
+
+provider Scop: 
+--------------
+    1. root level provider
+    2. Component  level provider
+    3. App level provider
+    4. route level provider
+
+
+Data Binding: 
+--------------
+    ->Data Binding In Angular connects your typescript component state to Your HTML Template sp that UI updated automatically when data changes 
+
+Types of Binding: 
+------------------
+1.  Interpolation        -> {{expression}}
+2.  property binding     -> [property]="expression"  Ex: [ngClass]="{className:isDisplay}"    ; in .ts -> isDisplay=true
+3.  event binding        -> (eventName)="handler($event)"
+4.  two-way binding      -> [(ngModel)]="property" 
+
+
+One way Data Binding: 
+---------------------
+    ->Event Binding:  Listens for user actions such as keystrokes or form submissions and runs a component method 
+
+Two-way Data Binding : 
+---------------------
+    ->Combines property  binding ([]) and event binding (()) to keep
+    form inputs and component variables synchronized simultaneously
+
+
+Data Transfer(Props) between Components : 
+------------------------------------------
+    1. parent to Child  data follow : 
+        ->transfer data from parent component to child component
+        ->To receives parent Component data in Child Component we use 
+            @Input()  decorator is used to receive data from parent component into a child 
+
+    2. Child to parent  data follow : 
+        ->@Output decorator is used along with EventEmitter to send data from a child to parent component 
+
+    3. Parent accessing Child->Parent using @ViewChild(): 
+        ->@ViewChild() is used to access the properties and methods of a child component directly from its parent Component 
+
+        Ex: 
+        ng g c send-email (child component )
+        ng g c email-details(parent component)
+
+
+Forms : 
+--------
+
+    1. Template driven Forms : 
+    --------------------------- 
+        ->Template driven forms are forms where the form structure , binding and validation are primarily defined inside the HTML template
+
+        ->important Concepts: 
+            1. FormsModule 
+            2. ngModel 
+            3. ngForm 
+            4. two-way data binding 
+            5. ngSubmit
+            6. Form Validation 
+
+Form Control States: 
+---------------------
+    1. valid               ->input satisfies validation rules 
+    2. invalid             ->input fails validation rules 
+    3. touched             ->user focused and left the input 
+    4. untouched           ->input has not been marked as touched 
+    5. dirty               ->user modified the input value 
+    6. pristine            ->use has not modified the value
+    7. pending             ->asynchronous validation is in progress 
+    8. disabled            ->form control is disabled 
+    9. errors              ->contains validation errors 
+
+
+
+Reactive Forms : 
+-----------------
+    ->Reactive forms are a modern-driven approach to handling a forms in Angular  
+    ->Where form controls , initial values , validation and form logic are define in te=he Typescript file rather that primarily in the HTML File 
+
+    ->reactive forms are provide by the "ReactiveFormsModule" from "@angular/forms"
+
+
+    important Concepts: 
+    -------------------
+        1. FormsGroup         ->Manages a collection of forms controls
+        2. AbstractControl  ->base class for the Forms controls 
+        3. FormControl      ->manages an individual input field 
+        4. FormArray        ->manages a dynamic collection of Controls 
+        5. FormBuilder      ->Simplifies form creation 
+        6. Validator        ->provides inbuilt validation methods 
+
+Built reactive Form Validators: 
+--------------------------------
+    1. Validators.required                  ->mandatory filed 
+    2. Validators.requiredTrue              ->checkbox must be Checked 
+    3. Validators.email                     ->email format validation
+    4. Validators.minLength(6)              ->minimum character length
+    5. Validators.maxLength(6)              ->maximum character length
+    6. Validators.min(2)                    ->minimum Numeric number(value)
+    7. Validators.max(2)                    ->maximum Numeric number(value)
+    8. Validators.pattern()                 ->regular expression validation
+    9. Validators.nullValidator             ->Always return no validation error 
+
+
+
+
+
+C#(C sharp): 
+------------
+    ->C# is a modern general-purpose , Object Oriented , strongly typed programming language developed by microsoft 
+    ->it is designed to build secure , scalable and high-performance application using .Net PlatForms 
+
+    ->it is introduced in the year 2003 but it developed in year 2000 by microsoft
+
+    ->We are using compiler to Compile #C code "Roslyn"
+
+Features of C#: 
+---------------
+    1. Object Oriented 
+    2. strongly Typed 
+    3. cross Platform
+    4. Type Safe 
+    5. Excepting Handling 
+    6. Automatic memory Management  
+    7. asynchronous programming 
+    8. High performance 
+    9. rich libraries 
+
+
+difference B/W C# and .NET : 
+-----------------------------
+
+Input/ OutPut Methods : 
+-------------------------
+    1. Console.write()               ->Prints without a new Line 
+    2. Console.writeLine()           ->Prints with new line 
+    3. Console.readLine()            ->Reads a line of user input 
+    4. Console.read()                ->Reads the next character as an integer
+    5. Console.ReadKey()             ->reads a keyword key 
+    6. Console.clear()               ->Clear the Console 
+
+
+DataTypes(DT): 
+-----------
+    ->DataTypes represent the what type of data we storing on that variable 
+
+    In C# DT classified into 3 types: 
+    ---------------------------------
+        1. Value Types 
+                i. integer 
+                ii.floating-point 
+                iii.character 
+                iv.  struct/Enum
+                v. boolean
+
+        2. Reference Types 
+            i.string 
+            ii.object 
+            iii.Array 
+            iv. Class/interface Types 
+            v. Delegate 
+
+        3. Pointer Types 
+            i. int* 
+            ii. char*
+            iii. void* 
+            vi. function pointer 
+
+
+
+
+Variables in C#:
+----------------
+    ->Variable are the named memory location used to store data or values and it can change N number of times duration execution 
+
+    ->Types of Variables : 
+    ---------------------
+        1. Local variables
+        2. instance variables(non-static variables)
+                i. constant (const)
+                ii. readonly
+                iii. parameter 
+        3. static variables(class level)
+        
+        
+1. Local variables: 
+-------------------
+    ->Any variables which is declared inside the method is called as local variables 
+    ->the scope of the variable is within the method 
+    ->We can differentiate local variable static or not-static
+    ->We can not utilize local variables before declaration
+    ->local variables doesn't have default values 
+
+
+2. instance variables(non-static variables):
+--------------------------------------------
+    ->Any variables which is declared inside the class and outside the method without static keyword is called as a instance variables 
+    ->all instance variables having default values 
+    ->the scope of instance within the class or outside class through object
+    ->access instance variables 
+            i. non-static -> static         ->Object creation required
+            ii. non-static->non-static      ->Object creation not required
+
+    ->instance variable having multiple copies 
+    ->all instance variables stored in heap memory
+
+
+3. Static Variables(Class variables): 
+--------------------------------------
+    ->Any variables which is declared inside the class and outside the method with static keyword is called as a static variables 
+    ->all static variables having default values 
+    ->the scope of static within the class or outside class through ClassName
+    ->access static variables 
+            i. static -> static             ->access directly without object creation
+            ii. static->non-static          ->access directly without object creation
+    ->static variable is single  copies 
+    ->all static variables stored in static pool memory 
+    
+
+Note : 
+    ->instance variables or static variable can not assign or reassign values in next line once after declaration
+
+
+
+Conditional Statements(Control Flow Statements) : 
+-------------------------------------------------
+    ->Control flow statements  are used to control the order in which instruction are executed in a program bases on Condition and repetition 
+
+    Types: 
+        1. Decision-making Statements
+                i.  if 
+                ii. if else 
+                iii.else if
+                iv. nested if else 
+                v. switch 
+                    ->switch is the pattern matching based on the input particular case will get match , if non of the cases not matched means default statements will get execute
+
+                    required: 
+                        1. switch 
+                        2. case 
+                        3. break 
+                        4. default
+
+                vi. switch expression (.net 8+ version )
+                        ->This is introduced in C#8.0. 
+                        ->it returns a values based on matching pattern
+
+                        Syntax : 
+                            variable switch{
+                                pattern1 => result1,
+                                pattern2 => result2,
+                                pattern4 => result3,
+                                _ => defaultResult
+                            };
+
+        2. looping statements
+                ->loops are used to execute a block of code repeatedly until a Condition becomes false or iteration is completed 
+                1. for Loop 
+                2. while Loop 
+                3. do while 
+                4. foreach loop
+                    ->used to iterate through arrays , collection other enumerable objects without manually managing index 
+
+                
+        3. jumping Statements
+                1. break 
+                2. continue 
+
+Methods : 
+---------
+    ->Methods are block of Statements which will get execute when ever it is called 
+    ->methods are defined inside classes or struct in c# 
+    
+    Notes: 
+        ->Code reusability
+        ->Reduces code Duplication 
+        ->improve readability
+        ->easy testing and debugging
+
+Syntax: 
+    access-Specifiers   access-modifiers   returnType methodName(parameters){
+
+        return 
+    }  
+
+->We can swap access-Specifiers and access-modifiers
+Types: 
+    ->Static Methods            ----|
+    ->non-static Methods        ----|       concrete methods 
+    ->Abstract methods 
+
+
+Static Methods : 
+----------------
+    ->any Methods which is declared with "static" keyword
+    ->Static methods are associated with Class 
+
+
+Method with parameters : 
+------------------------
+    ->when ever we want to pass input to the method when we need to used method with parameter
+
+    1. parameters and arguments
+    2. pass by value(default) 
+    3. ref parameter
+    4. out parameter 
+            ->out keyword allows a method to assign a value to caller's variable.
+            ->it is commonly used to return additional results 
+            Syntax: 
+
+                returnType MethodName(parameter.. , out datatype result){
+                        result=initializeValue;
+                }
+
+                MethodName(arguments... , out datatype x)
+
+
+
+
+        static void display(out string name ){
+            name="Ravi";
+        }
+
+    display(out string n);
+    Console.WriteLine(n);
+
+                
+    5. in parameter
+        ->The in keyword passes a parameter by readonly Reference ,
+        the method cannot reassign the parameter
+        Syntax: 
+            returnType methodName(in dataType variableName,...){
+
+            }
+            methodName(in value)
+
+
+    6. named arguments
+        ->arguments  passed using parameter names instead of depending on their position
+
+        Ex:
+            void displayDetails(string name, string email, int age){
+                Console.WriteLine($"Name : {name} Email :{email} Age:{age}")
+            }
+            displayEmpDetails(age: 25, email: "sai@gmail.com", name: "sai kumar");
+            displayEmpDetails( email: "ravi@gmail.com",age: 35, name: "Ravi kumar");
+
+    7. params parameters 
+        ->allows a method to accept a variable number of arguments
+        Ex: 
+        
+            int Sum(params int[] arr)
+                {
+                    int sum = 0;
+                    foreach (int a in arr)
+                        {
+                            sum += a;
+                        }
+                    return sum;
+            }
+        int t1 = Sum(50, 'c');
+        int t2 = Sum(10, 80, 30);
+        int t3 = Sum(50, 60, 70, 90, 10);
+        Console.WriteLine(t1);
+        Console.WriteLine(t2);
+        Console.WriteLine(t3);
+
+
+
+    8. optional parameters
+    -> parameters that contains default values 
+    Ex: 
+
+
+
+
+Non-static Methods: 
+-------------------
+    ->Any methods which is declared without static keyword is called as Non-Static methods 
+    ->all Non-static are associated with class Object
+
+
+Method Overloading : 
+---------------------
+    ->developing a multiple methods with the same name but variation in the parameters list 
+    ->variation in the parameter List means : 
+        1. variation in over of parameters occurs 
+        2. variation in length of the parameters 
+        3. variation in parameter dataTypes 
+
+    ->we can Overload both static method and non-static method 
+    ->We can also Overload "main" method 
+
+
+
+
+Method OverRiding: 
+-------------------
+    ->developing a method in subclass with the same name and signature as in the superClass but different implementations in subclass
+    ->without Inheritance we can not achieve OverRiding 
+    ->not possible to overRide virtual static methods 
+
+    Keywords: 
+        1. virtual  ->super Class 
+        2. override ->sub Class 
+
+
+
+TypeCasting: 
+-------------
+    ->Converting one type of data to Another type of data 
+     Types: 
+        1. Implicit Type Casting/internal Type Casting 
+            ->Converting smaller datatype to any of its bigger data types
+            ->here compiler internally converts without data loss 
+
+        Ex: 
+
+            byte b=24;
+            int i=b;
+
+            char ch='A';
+            int ai=ch;
+
+
+        Ex: Non-Primitive type Casting (Up Casting)
+                ->Converting subclass object to Superclass Type is called a upCasting  
+
+            class Parent{}
+            class Child:Parent{}
+
+            Parent c1=new Child()
+
+
+        2. Explicit Type Casting/External Type Casting 
+            ->Converting larger dataType to any of its smaller datatype 
+            ->here compiler internally will not converts one type to another type  
+            ->here Data loss happens 
+
+            Ex: 
+                double d=5215.56;
+                int dNum=(int)d;
+
+                int a=100;
+                char ch1=(ch1) a;
+
+        Ex: Non-Primitive type Casting (down Casting)
+            ->Converting superclass object to subclass type is called as downCasting
+            ->without upCasting we can perform downCasting
+
+            class Parent{
+
+            }
+            class Child:Parent{
+
+            }
+
+            Parent p1=new Child();    //upCasting
+            Child c1=(Child) p1;
+
+    
+
+Constructor: 
+------------
+    ->constructor is the spacial method or spacial member of the class used to initial the variables 
+    ->Constructor will get invoke automatically when we  create object
+    Rules : 
+    --------
+        1. Constructor doesn't have returnType
+        2. Constructor doesn't return any values 
+
+    Types: 
+    -------
+        1.
+        2.
+        3.
+        4.
+        5.
+        6.
+        7.
+
+this Keyword: 
+-------------
+    ->This keyword refers to the current instance of a class or struct
+
+    ->"this" is used to access current class instance variables or methods and invoke another constructor in same class 
+
+
+Constructor Chaining: 
+--------------------
+    ->calling one constructor to another constructor in same class is called as a constructor Chaining
+
+
+OOPS: 
+-----
+    1. Class : 
+    ----------
+        ->Class is blue print or template to create object 
+
+        Object: 
+            ->An instance of a Class that contains both state and behavior
+            ->state means what it can hold :all instance variables are state of the object
+            ->behavior means how it behaviors : all instance methods/non-static methods are behavior of the object
+
+
+    Fields: 
+    ------
+        ->Fields are variables declared directly inside a class or struct 
+
+        Types of Fields: 
+        ---------------
+            1. Instance Fields 
+            2. Static Fields
+            3. readonly Fields 
+            4. constant Fields 
+            
+    Properties: 
+    ----------
+        ->properties provide controlled access to the data of a class using "get" and "set" accessors
+
+        Types: 
+            1.Read-write          -> get;  set; 
+            2.Read-only           -> get; 
+            3.Write-only          -> set accessor
+            4.Auto-implemented    -> get;set; 
+            5.Init-only           -> get; init; 
+            6.computed            ->    =>expression
+
+Access Modifiers : 
+------------------
+    ->access modifiers define the accessibility or visibility pf class and their members
+
+    Types: 
+        1.
+        2.
+        3.
+        4.
+        5.
+        6.
+
+note: 
+    ->by default all class members are private and top level classes are internal 
+
+
+namespace: 
+----------
+    ->namespace is logical container used to organize related classes, interface , structs, enums and other types 
+
+    ->namespace helps to avoid naming conflicts and improve code organization 
+
+
+Inheritance: 
+-------------
+    ->
+    Syntax: 
+        class Parent{
+
+        }
+        class Child:parent{
+
+        }
+    
+Types of Inheritance: 
+---------------------
+    1. Single level Inheritance
+    2. multi level Inheritance
+    3. multiple Inheritance
+    4. Hybrid Inheritance
+    5. Hierarchical Inheritance
+
+
+"base" keyword: 
+--------------
+    ->base keyword are used to access super class members(properties) and invoke super class Constructor
+
+    Ex: 
+
+    class Parent{
+            public int age;
+            public string name;
+            Parent(int age, string name){
+                this.age=age;
+                this.name=name;
+            }
+    }
+
+    class Child:Parent{
+            child(int a,string n):base( a,n){}
+    }
+
+    new Child(25,'roja');
+
+Interface : 
+------------
+    ->interface defines a contract that implementing classes or struct 
+    ->interface used to achieve abstraction , loose Coupling and multiple interface Inheritance
+
+    Ex: 
+        interface IPayment{
+            void pay(double amount);
+        }
+        class UpiPayment:IPayment{
+             public void pay(double amount){
+
+             }
+        }
+
+
+Binding: 
+---------
+    ->Binding is process of associating a method call with method implementations to be executed 
+
+   Types of bending : 
+   ---------------- 
+            1. Early Binding
+                ->Method declaration will get bended to definition during compile time based on argument passing 
+                ->Early Binding happens in compile time so thats why are calling early binding 
+                Ex: CompileTime polymorphism and method Overloading
+
+
+
+            2. Late Binding
+                ->Method declaration will get bended to definition during run time based on object creation
+                ->Method Calling happens during run time so thats why are calling Late binding 
+                Ex: Runtime polymorphism and method OverRiding
+
+
+
+Modern C# Types(C# 9+): 
+-----------------------
+    1. record 
+    2. struct
+    3. tuple 
+    4. dynamic 
+
+Record: 
+-------
+    ->record type designed primarily for representing data with value-based equality
+    ->by default a "record" is Reference type 
+
+    Syntax: 
+        public record RecordName(parameters...);
+
+
+
+    ->Records reduce boilerplate code by automatically generating constructor, equality methods , ToString() another other members 
+    ->The Compiler automatically generates the constructors and properties for this positional records 
+
+
+structs:
+-------
+    ->structs are user-defined value types that can contain fields , properties , methods and constructors
+
+    Ex: 
+        struct Point {
+            public int X;
+            public int Y;
+
+            public Point(int x,int y){
+                X=x;
+                Y=y;
+            }
+           public void Display(){
+                Console.WriteLine($"{X},{Y}")
+            }
+        }
+
+    Uses: 
+    -----
+        ->coordinates, colors,dimensions, date and time values 
+
+Note: 
+    struct cannot inherit from another class or struct , but they can implements interface 
+
+
+Tuple : 
+-------
+    ->Tuples is used to group multiple values of different data types without creating a separate class 
+
+    Ex: 
+    var student=(101,"rahul",85.5); 
+
+
+Exception Handling: 
+------------------
+    ->Exception is an event it stops the execution suddenly and terminates follow execution to handle this condition using try catch or try catch finally blocks is called as Exception handling
+
+    Common Exception: 
+        1. DivideByZeroException
+        2. NullReferenceException
+        3. IndexOutOfRangeException 
+        4. FormateException
+        5. OverflowException
+        6. FileNotFoundException
+        7. ArgumentException
+
+
+Custom Exception: 
+-----------------
+    
+
+
+Collections : 
+------------
+    ->Collections are used to store , manage , retrieve and manipulate groups of objects dynamic
+    ->Unlike arrays, most commonly used collections can grow or shrink at  Runtime
+
+    ->All collections are present in 
+            System.Collections.Generic      namespace
+
+    
+    Types of Collections: 
+    ---------------------
+        1. List<T>
+        2. Dictionary<Tkey, TValue>
+        3. HastSet<T>
+        4. Queue<T>
+        5. Stack<T>
+
+
+List<T> : 
+----------  
+    ->List is a strongly typed dynamic array that Supports indexing and duplicate elements 
+    ->List follows dynamic size 
+
+    Methods in List Class: 
+    ---------------------
+        1. Add()            ->adds an elements 
+        2. AddRange()       ->adds multiple elements
+        3. Insert()         ->insert  Element at specific index 
+        4. Remove()         ->Remove a specific index value 
+        5. RemoveAt()       ->Removes by index 
+        6. Contains()       ->check whether a value exists 
+        7. Sort()           ->sort elements
+        8. Reverse()        ->reverse elements
+        9. Count()          ->Returns number of elements
+        10. Clear()         ->Removes all Elements
+
+        
+Dictionary<Tkey, TValue>
+-------------------------
+    ->Dictionary stores data in key-value pair format 
+    ->Keys are unique in Dictionary
+    ->Dictionary does not accept keys as a null but we can store null values 
+
+    Methods in Dictionary Class: 
+    ---------------------------
+        1. Add()            ->adds an elements 
+        2. Remove()         ->Remove a specific value bases on key 
+        3. ContainsKey()    ->check key Availability
+        7. ContainsValue()  ->check value Availability
+        8. TryGetValue()    ->safely retrieve data 
+        9. TryAdd()          ->adds if key does not exist 
+        10. Clear()         ->Removes all Elements
+
+
+
+HastSet<T>: 
+-----------
+    ->HastSet stores unique elements 
+    ->it does not Support index based access or guarantee order 
+    ->hastSet doesn't allows null 
+
+
+Queue<T>: 
+---------
+    ->Queue follows FIFO (first in first out)
+    ->it allows dynamic data 
+    
+    Methods : 
+    -----------
+        1. Enqueue()        ->add Element at the rear (end)
+        2. Dequeue()        -> removes and return the first element
+        3. Peek()           ->return the first element without removing
+        4. TryDequeue()     -> safely removes an element
+        5. Count 
+
+Stack<T>: 
+---------
+    ->Stack follows LIFO (last in first out)
+    ->it allows dynamic data 
+
+    Methods: 
+    --------
+        1. Push()     ->adds an element
+        2. Pop()      ->Removes the top element
+        3. Peek()     ->return the top element
+        4. TryPop()   ->safely removes the top element 
+        5. Count 
+
+
+Generic: 
+---------   
+    ->Generics allows us to create reusable type-safe classes , methods , interfaces without specifying a concrete data type during declaration
+
+    Generic class: 
+    ---------------
+    class className<T>{
+
+    }
+
+    className<string> c1=new className<string>();
+    className<int> c1=new className<int>();
+
+
+
+Delegates: 
+----------
+    -> Delegates is a type-safe Reference to one or more methods having compatible method signature
+    ->Delegates are useful for callbacks , event handling and passing methods as arguments 
+
+    Syntax: 
+        delegate ReturnType DelegateName(parameter);
+
+
+Types of Delegates: 
+-------------------
+    1. single cast delegate       ->References one method 
+    2. multi cast delegate        ->References multiple methods 
+    3. Generic built-in delegate  ->Action , Func , Predicate
+
+
+
+Lambda expressions: 
+--------------------
+    ->A Lambda expression is a concise way of defining an Anonymous function 
+
+    Syntax: 
+        (parameter)=> expression
+
+Action 
+-------
+    ->used when a method does not return a values 
+    Ex 1: 
+        Action<string> display=name=>{
+            Console.writeLine(name);
+        }
+        display("Hello C#);
+
+
+    Ex 2: 
+        Action<string, int,string> display=(name,age, email)=>{
+            Console.writeLine($"{name},{age}{email}");
+        }
+        display("reddy", 25 , "reddy@gmail.com");
+
+Func: 
+-----   
+    ->used when a method returns a value 
+    ->The last Generics type represents the return type 
+
+    Ex: 
+        Func<int ,int,string , double> 
+
+Predicate:
+----------
+    ->used to evaluate a condition and returns either true or false 
+Ex: 
+    Predicate<int> isEligible = (age) => age >= 18;
+    Console.WriteLine(isEligible(15));
+
+Events and Event Handlers: 
+--------------------------
+    ->Event a mechanism that allows an object to notify other objects when a particular action occurs 
+    ->Events follow the Publisher-Subscriber design pattern 
+
+    Concepts: 
+        1. Publisher     ->declares and raise the event 
+        2. Subscriber    ->Listens to the events
+        3. Event Handler ->Method executed when an event occurs
+        4. event         ->keyword used to declare an event 
+        5. +=            ->Subscriber to an event 
+        6. -=            ->unSubscriber from an event 
+
+    Ex: Order Placement 
+
+
+
+
+
+ dotnet add package System.Speech 
